@@ -23,5 +23,10 @@
       "source": "payload/Icons/rckShapeCut.svg",
       "destination": "vcRoot/Icons/rckShapeCut.svg"
     }
-  ]
+  ],
+  "publishRequest": {
+    "bump": "minor",
+    "notes": "스냅 종류 선택 옵션, 3D 평면 회전 고리, 면 클릭 시 그 면으로 바로 자르기 추가",
+    "requestedBy": "wbslqj2008"
+  }
 }
