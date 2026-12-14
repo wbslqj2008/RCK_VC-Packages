@@ -23,5 +23,10 @@
       "source": "payload/Icons/rckShapeCut.svg",
       "destination": "vcRoot/Icons/rckShapeCut.svg"
     }
-  ]
+  ],
+  "publishRequest": {
+    "bump": "patch",
+    "notes": "이미지 저장 시 화면 확대에 따라 치수 글자 · 선이 작게 나오던 문제 수정 (늘 같은 비율, 확대했으면 해상도만 높게)",
+    "requestedBy": "wbslqj2008"
+  }
 }
