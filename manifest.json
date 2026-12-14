@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:54:09Z",
+  "updatedAt": "2026-12-14T06:22:58Z",
   "packages": [
     {
       "id": "rck.codelens",
@@ -195,12 +195,12 @@
       "id": "rck.addon-manager",
       "name": "RCK Addon Manager",
       "type": "addon",
-      "version": "3.1.1",
+      "version": "3.1.2",
       "description": "Visual Components Add-on 및 eCatalog 패키지 관리자",
-      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-45351756246-1/rck.addon-manager-3.1.1.zip",
-      "sha256": "E084976CEE2B24B06287557645D40E1E7C4AB3B7809A60694DE41DEA30720FB9",
-      "contentSha256": "F4F5F2727C68851797F697CC5336D36DC0FF86C9D26E142DC53349D85CAEB65F",
-      "publishedAt": "2026-11-24T07:55:44Z",
+      "downloadUrl": "https://github.com/wbslqj2008/RCK_VC-Packages/releases/download/auto-49226504531-1/rck.addon-manager-3.1.2.zip",
+      "sha256": "BF5A50C8801CA95EFA8AB50F7881BCE7A3A75103C06A2832F5DB736387E6E0A2",
+      "contentSha256": "26075C7AA84A3C08D77EACFA0BB7A0060D8814D7A2D96765B87B38433B719556",
+      "publishedAt": "2026-12-14T06:22:58Z",
       "archiveType": "zip",
       "restartRequired": true,
       "systemPackage": true,
@@ -209,12 +209,12 @@
         "5.1"
       ],
       "releaseNotes": [
-        "설정 창을 닫으면 설치 대상 경로가 지워져 모든 패키지가 비호환으로 보이던 문제 수정"
+        "저장소 이름 변경 뒤 GitHub 로그인이 계속 풀리던 문제 수정, 패키지 제거가 VC 자체 파일(log4net.dll 등)을 지우지 않도록 보호"
       ],
       "contentFiles": [
         {
           "destination": "vcRoot/Plugin.RCKAddonManager.dll",
-          "sha256": "40738FC66660DF818A62D97C54319040326F4BFB5EEA3F6D964A673A9A3788AB"
+          "sha256": "EA177A60AEAC434068F73D8BC1FDFF161B4E3CA6D937F628AB9E96EE9D67014F"
         }
       ],
       "versions": [
@@ -396,7 +396,7 @@
         }
       ],
       "mainDll": "Plugin.RCKAddonManager.dll",
-      "mainDllSha256": "40738FC66660DF818A62D97C54319040326F4BFB5EEA3F6D964A673A9A3788AB"
+      "mainDllSha256": "EA177A60AEAC434068F73D8BC1FDFF161B4E3CA6D937F628AB9E96EE9D67014F"
     },
     {
       "id": "rck.coiltrace",
@@ -4321,6 +4321,21 @@
         }
       ],
       "versions": [
+        {
+          "version": "2.2.2",
+          "contentFiles": [
+            {
+              "destination": "vcRoot/Plugin.RCK.ShapeCut.dll",
+              "sha256": "272F14269F71F8486CCFB433226215D25C475058B164A7DE237AEC780BE4A59F"
+            },
+            {
+              "destination": "vcRoot/Icons/rckShapeCut.svg",
+              "sha256": "FF6ACAB312A1F3EB64D9DC8FEBEBDCE7930185D80E37BA839DE035773BA012A8"
+            }
+          ],
+          "mainDll": "Plugin.RCK.ShapeCut.dll",
+          "mainDllSha256": "272F14269F71F8486CCFB433226215D25C475058B164A7DE237AEC780BE4A59F"
+        },
         {
           "version": "2.2.1",
           "contentFiles": [
