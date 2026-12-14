@@ -23,5 +23,10 @@
       "source": "payload/Icons/rckShapeCut.svg",
       "destination": "vcRoot/Icons/rckShapeCut.svg"
     }
-  ]
+  ],
+  "publishRequest": {
+    "bump": "patch",
+    "notes": "치수 방향을 치수선 자리로 자동 결정(위 · 아래 = 가로, 좌우 = 세로, 비스듬히 = 정렬, Shift = 가로 · 세로만), 치수 글자 크기 조절 추가",
+    "requestedBy": "wbslqj2008"
+  }
 }
