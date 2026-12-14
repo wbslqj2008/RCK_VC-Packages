@@ -23,5 +23,10 @@
       "source": "payload/Icons/rckShapeCut.svg",
       "destination": "vcRoot/Icons/rckShapeCut.svg"
     }
-  ]
+  ],
+  "publishRequest": {
+    "bump": "patch",
+    "notes": "3D 이동 화살표가 평면 방향(H · V · N)을 따름, 크기 손잡이는 끄는 쪽만 늘어남(Ctrl = 양쪽), 단면 측정에 선형 치수 옵션 추가, 창 버전 표시 수정",
+    "requestedBy": "wbslqj2008"
+  }
 }
