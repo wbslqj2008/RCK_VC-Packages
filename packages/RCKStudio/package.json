@@ -28,12 +28,13 @@
       "destination": "vcRoot/Plugin.RCKStudio.dll"
     },
     {
-      "source": "payload/log4net.dll",
-      "destination": "vcRoot/log4net.dll"
-    },
-    {
       "source": "payload/Plugin.RCKStudio.dll.config",
       "destination": "vcRoot/Plugin.RCKStudio.dll.config"
     }
-  ]
+  ],
+  "publishRequest": {
+    "bump": "patch",
+    "notes": "VC에 원래 들어 있는 log4net.dll을 패키지에서 제외",
+    "requestedBy": "wbslqj2008"
+  }
 }
