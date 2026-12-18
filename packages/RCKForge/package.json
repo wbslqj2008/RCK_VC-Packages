@@ -375,6 +375,258 @@
     {
       "source": "payload/Icons/rckForgeSection.svg",
       "destination": "vcRoot/Icons/rckForgeSection.svg"
+    },
+    {
+      "source": "payload/Icons/rckForge3DArray.svg",
+      "destination": "vcRoot/Icons/rckForge3DArray.svg"
+    },
+    {
+      "source": "payload/Icons/rckForge3DMove.svg",
+      "destination": "vcRoot/Icons/rckForge3DMove.svg"
+    },
+    {
+      "source": "payload/Icons/rckForge3DRotate.svg",
+      "destination": "vcRoot/Icons/rckForge3DRotate.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeAlign.svg",
+      "destination": "vcRoot/Icons/rckForgeAlign.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeAttDef.svg",
+      "destination": "vcRoot/Icons/rckForgeAttDef.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeAttEdit.svg",
+      "destination": "vcRoot/Icons/rckForgeAttEdit.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeBalloon.svg",
+      "destination": "vcRoot/Icons/rckForgeBalloon.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeBom.svg",
+      "destination": "vcRoot/Icons/rckForgeBom.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeBoundary.svg",
+      "destination": "vcRoot/Icons/rckForgeBoundary.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeConstraintBar.svg",
+      "destination": "vcRoot/Icons/rckForgeConstraintBar.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDcAligned.svg",
+      "destination": "vcRoot/Icons/rckForgeDcAligned.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDcAngular.svg",
+      "destination": "vcRoot/Icons/rckForgeDcAngular.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDcDiameter.svg",
+      "destination": "vcRoot/Icons/rckForgeDcDiameter.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDcHorizontal.svg",
+      "destination": "vcRoot/Icons/rckForgeDcHorizontal.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDcRadius.svg",
+      "destination": "vcRoot/Icons/rckForgeDcRadius.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDcVertical.svg",
+      "destination": "vcRoot/Icons/rckForgeDcVertical.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDelCon.svg",
+      "destination": "vcRoot/Icons/rckForgeDelCon.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDimArc.svg",
+      "destination": "vcRoot/Icons/rckForgeDimArc.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDimBreak.svg",
+      "destination": "vcRoot/Icons/rckForgeDimBreak.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDimJogged.svg",
+      "destination": "vcRoot/Icons/rckForgeDimJogged.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDimOrdinate.svg",
+      "destination": "vcRoot/Icons/rckForgeDimOrdinate.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDimSpace.svg",
+      "destination": "vcRoot/Icons/rckForgeDimSpace.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeDimStyle.svg",
+      "destination": "vcRoot/Icons/rckForgeDimStyle.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeEditFeature.svg",
+      "destination": "vcRoot/Icons/rckForgeEditFeature.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeFlatShot.svg",
+      "destination": "vcRoot/Icons/rckForgeFlatShot.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeFrame.svg",
+      "destination": "vcRoot/Icons/rckForgeFrame.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeFrameGen.svg",
+      "destination": "vcRoot/Icons/rckForgeFrameGen.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcCoincident.svg",
+      "destination": "vcRoot/Icons/rckForgeGcCoincident.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcCollinear.svg",
+      "destination": "vcRoot/Icons/rckForgeGcCollinear.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcConcentric.svg",
+      "destination": "vcRoot/Icons/rckForgeGcConcentric.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcEqual.svg",
+      "destination": "vcRoot/Icons/rckForgeGcEqual.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcFix.svg",
+      "destination": "vcRoot/Icons/rckForgeGcFix.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcHorizontal.svg",
+      "destination": "vcRoot/Icons/rckForgeGcHorizontal.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcParallel.svg",
+      "destination": "vcRoot/Icons/rckForgeGcParallel.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcPerpendicular.svg",
+      "destination": "vcRoot/Icons/rckForgeGcPerpendicular.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcTangent.svg",
+      "destination": "vcRoot/Icons/rckForgeGcTangent.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGcVertical.svg",
+      "destination": "vcRoot/Icons/rckForgeGcVertical.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeGroup.svg",
+      "destination": "vcRoot/Icons/rckForgeGroup.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeHole.svg",
+      "destination": "vcRoot/Icons/rckForgeHole.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeInterfere.svg",
+      "destination": "vcRoot/Icons/rckForgeInterfere.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeLoft.svg",
+      "destination": "vcRoot/Icons/rckForgeLoft.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeMassProp.svg",
+      "destination": "vcRoot/Icons/rckForgeMassProp.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeMirror3D.svg",
+      "destination": "vcRoot/Icons/rckForgeMirror3D.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeOverkill.svg",
+      "destination": "vcRoot/Icons/rckForgeOverkill.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgePathway.svg",
+      "destination": "vcRoot/Icons/rckForgePathway.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgePlot.svg",
+      "destination": "vcRoot/Icons/rckForgePlot.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgePolyEdit.svg",
+      "destination": "vcRoot/Icons/rckForgePolyEdit.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeQDim.svg",
+      "destination": "vcRoot/Icons/rckForgeQDim.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeQSelect.svg",
+      "destination": "vcRoot/Icons/rckForgeQSelect.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeRay.svg",
+      "destination": "vcRoot/Icons/rckForgeRay.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeRecover.svg",
+      "destination": "vcRoot/Icons/rckForgeRecover.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeRevCloud.svg",
+      "destination": "vcRoot/Icons/rckForgeRevCloud.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeRobotPath.svg",
+      "destination": "vcRoot/Icons/rckForgeRobotPath.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeScript.svg",
+      "destination": "vcRoot/Icons/rckForgeScript.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeShell.svg",
+      "destination": "vcRoot/Icons/rckForgeShell.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeSlice.svg",
+      "destination": "vcRoot/Icons/rckForgeSlice.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeSolidEdit.svg",
+      "destination": "vcRoot/Icons/rckForgeSolidEdit.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeSplineEdit.svg",
+      "destination": "vcRoot/Icons/rckForgeSplineEdit.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeTable.svg",
+      "destination": "vcRoot/Icons/rckForgeTable.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeTableEdit.svg",
+      "destination": "vcRoot/Icons/rckForgeTableEdit.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeTool.svg",
+      "destination": "vcRoot/Icons/rckForgeTool.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeUngroup.svg",
+      "destination": "vcRoot/Icons/rckForgeUngroup.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeXLine.svg",
+      "destination": "vcRoot/Icons/rckForgeXLine.svg"
     }
   ]
 }
