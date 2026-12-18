@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:40:50Z",
+  "updatedAt": "2026-12-18T04:48:48Z",
   "packages": [
     {
       "id": "rck.codelens",
@@ -624,12 +624,12 @@
       "id": "rck.rckforge",
       "name": "RCK Forge",
       "type": "addon",
-      "version": "3.1.1",
+      "version": "3.1.2",
       "description": "5.1 마이그레이션",
-      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-48023255854-1/rck.rckforge-3.1.1.zip",
-      "sha256": "1E24E9414F9B2BCE9FDB6947D398FEA622F0BE062C81D47AA2B8D5D64AC7D624",
-      "contentSha256": "6AED3E77514D3DDD5087865C55EC83188DCC58A02D1203561D13C18B8C064D3B",
-      "publishedAt": "2026-12-08T08:49:36Z",
+      "downloadUrl": "https://github.com/wbslqj2008/RCK_VC-Packages/releases/download/auto-50227423073-1/rck.rckforge-3.1.2.zip",
+      "sha256": "5F95A48E523779C1B0D97466A4E856A5144FA58C626FDF754B9BED7FAA1A98E5",
+      "contentSha256": "D45AE732D9C1E0A9CC4D53A4CBDF32DF3E9D1D35B56216C91965B62C86E01AF5",
+      "publishedAt": "2026-12-18T04:48:48Z",
       "archiveType": "zip",
       "restartRequired": true,
       "systemPackage": false,
@@ -638,12 +638,12 @@
         "5.1"
       ],
       "releaseNotes": [
-        "RCK Forge: 단면(SEC) 기능 추가, 형상투영 확장(VC 모델 투영 -> CUT/PP), 직사각형 Ortho 등 수정"
+        "RCK Forge: 로봇 경로, 패스웨이, PDF 플롯, 표/부품표/풍선, 구속, 로프트, 폴리선/스플라인 편집, 치수 도구, 자동저장/복구, 질량특성, 로봇툴, 간섭검사, 쉘, 구멍, 3D패턴/대칭, 슬라이스, 알루미늄 프레임, 피처 재편집 추가, 옵션창 오토캐드처럼 변경, HOME 탭 커서 안보이던 문제 수정"
       ],
       "contentFiles": [
         {
           "destination": "vcRoot/Plugin.RCK.Forge.dll",
-          "sha256": "14C172A573A9174364F8F96EF79727FCB80570C6F8B51CFFF79AFFCF794F9EE3"
+          "sha256": "185CB3960DE7F25E2629E1FA259CD919310D7689A6514BE8618D242E5F6208C8"
         },
         {
           "destination": "vcRoot/Icons/rckForge2D.svg",
@@ -971,7 +971,7 @@
         },
         {
           "destination": "vcRoot/RCKForge/RCKForge.Dxf.dll",
-          "sha256": "2BC20CD897F8D75FBED1983F05DBC72F642AFBCA20F06D650F1089518C175D28"
+          "sha256": "3079D6EA86BB9C5ACF7B659E28F16799DEF62C9122C60AC6B343138E0A0E6C5F"
         },
         {
           "destination": "vcRoot/RCKForge/System.Buffers.dll",
@@ -1000,6 +1000,258 @@
         {
           "destination": "vcRoot/Icons/rckForgeSection.svg",
           "sha256": "60F3974783627945D207786FCEC51DC47C986F061EB01CEE8E9612D06ECA30DD"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForge3DArray.svg",
+          "sha256": "31CBE8A9106551C947CDDD39702BD88EADA5E6CB0EC2409FB66B27522AF43863"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForge3DMove.svg",
+          "sha256": "E7A3539011CDC21172A0AF82C527E3E9924A39FA2F16B86ECE352A2B776E8EF7"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForge3DRotate.svg",
+          "sha256": "6138CCB35DEF770DFB227C3CBE86F9AC9A15E2E48740928090F22601AAC761DB"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeAlign.svg",
+          "sha256": "CDE874DC19F238D13E59A501838BC56603D36B32781A7715737FA36CC53337D2"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeAttDef.svg",
+          "sha256": "02A541F450E46D24B589E633304E3E2A5D813B2BC80DCB7B5FADCAB386D4A71D"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeAttEdit.svg",
+          "sha256": "094B5E31E401FF045072EFBC23D3890F2FA4A829C50C246AAEA8ACB9DEEFCB5F"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeBalloon.svg",
+          "sha256": "6865B54415F5F081764FB2D51CCB2E986DABB83F00765DA98D23B6738B999007"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeBom.svg",
+          "sha256": "0029F4F5892436D5990DBDD8DA49F462C5A7F88ECC604BD4A766A802DD7CC0AA"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeBoundary.svg",
+          "sha256": "E745FDDC660AE9C36D4438DE63379DDE6ECC0240CE69E786228E237B5B6DCC75"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeConstraintBar.svg",
+          "sha256": "C4795F8F14201CB26ABF639056B2CD5735BCF042B8BDEE439A5C2144C1E55038"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDcAligned.svg",
+          "sha256": "E09A3A162D327C961815043AE2D4E14BEAC22795C4D3ACEEE79D91DE6B09FF3F"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDcAngular.svg",
+          "sha256": "1356E4D16D2156042A842960AB2580A1AFC08D842156A3639AF82CE5B0CA7CDB"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDcDiameter.svg",
+          "sha256": "F81A248F2BF95512A81F790A45705E8FFF490E6FD02C4215989C90623F691075"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDcHorizontal.svg",
+          "sha256": "998670B7D7E185DAC8FEB7F0063B7F7FE8A798E4B7FBAB8669232EEFAC42851F"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDcRadius.svg",
+          "sha256": "DC03F9B84B97836ACD15602D68376DF92F3A92CE5B6416D1F91D114492A3F4B2"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDcVertical.svg",
+          "sha256": "F438ACF76CEFB1A05EF384B14ABED56C989A0D773BDCC29DB9DE581EC8C25022"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDelCon.svg",
+          "sha256": "8FFFDC68062E77863C9FE634C6C316559308231B43A3C2051F174A9F638AD345"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDimArc.svg",
+          "sha256": "1665C177C8FAB3595EF55DC670A01E3EB5080EACD1C050B7A8A4B2B7BEC7607B"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDimBreak.svg",
+          "sha256": "E794946CA7075D22593304521B43BFF7A8BF03F17800266D9AC740F2533749C6"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDimJogged.svg",
+          "sha256": "7EC33869462D4CE1D42E4013D60DAF61160B0D9D7D3EDF60B60FFC0C2AA5B6ED"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDimOrdinate.svg",
+          "sha256": "FA446B04CF5EEB8DF6C253B5092CEF6666B275630A1FFF02EBC2671BB1454C73"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDimSpace.svg",
+          "sha256": "8A6ACB9D95D7D82A61D7ED29E08B67093D1819A4170A359AD95B98354525E2E7"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeDimStyle.svg",
+          "sha256": "95594070F7676F5AD98988257B5E0376B42E25D679324E23FC054C7D84598C05"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeEditFeature.svg",
+          "sha256": "7A5D003C701CD14EA0EB8427969D2A3095F857BB49FD4404939B382DA3EF331F"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeFlatShot.svg",
+          "sha256": "286CE47F0DB63375E72B760CB2C2F9FC5C91B8D088ABF293EB223D456C1D9E89"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeFrame.svg",
+          "sha256": "104FBD83369A743684865E9660977418ECE8426A4CA21C3322FA9E0BFB6AFBD8"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeFrameGen.svg",
+          "sha256": "4FF5CED522E24F75D987C3AA35FF1FBA8C2F722AB32466F9EA9F263693F0B27C"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcCoincident.svg",
+          "sha256": "016C937035045CC0B113C29465ADFF00866D194B0A6AE4B2ECEF167A4B5EFD37"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcCollinear.svg",
+          "sha256": "123EC3188C4BDCEFFE6AF25EDDF15F5860C36753E0D28FCB2CF54FB9A1359CD0"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcConcentric.svg",
+          "sha256": "A773D55685DF5D81883C5954FE44B31747B448B1E084E9A0BBF25FDDBF819277"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcEqual.svg",
+          "sha256": "233BB55918F29EE9C75E62817E6D477DCD24B19B1469EB248D84C53D205F0090"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcFix.svg",
+          "sha256": "492CA14051396A7E7DE8EBE1EFD5D16B02738DFC14A5C7D699CB16D8B55FE2DC"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcHorizontal.svg",
+          "sha256": "93A9A5AA5AA3E79D4F1D196945BA107B57B8D05A4ADCA2C5CD367818A9ACAE58"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcParallel.svg",
+          "sha256": "DF559DDEF27E7DE18A67FCE7F575D2FBAEAE567FF47557E3DFA184D32662B61C"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcPerpendicular.svg",
+          "sha256": "9EF99CE0571C56FF0FCCA1AAD81FAEFDCB4E7A55C997CCC55E4588C2B6BDE7C8"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcTangent.svg",
+          "sha256": "71DCF23C2F9346D9DD06F6F179946D3DA531CAB7AEAE2F040311B759377C0BDD"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGcVertical.svg",
+          "sha256": "41C079526C84C3C09C37B5B7AAF9506371CCFF1B2FE5683D78BFDEE6167EDA2E"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeGroup.svg",
+          "sha256": "A8A2DE9B1711454C34C3E687FBBD406BD112C5F6DDD4E1A5D1806DFA6D03B959"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeHole.svg",
+          "sha256": "DE6ADF534F4128A03732E8E839BE1CF5C5C52D2D22EB51814779470F04DCCB44"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeInterfere.svg",
+          "sha256": "8F5DE7C5C24C51422B301BD4D5B4E57B3DE99AD65AA97E7C0EA693DD05FED491"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeLoft.svg",
+          "sha256": "02926D4B0F4DF844D74AE7D10AD7AEFA42244B5C78611DC6545675187BA22645"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeMassProp.svg",
+          "sha256": "24C8E09D696C886255369218FDC99081D115714E9979B87C725899892A1D603D"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeMirror3D.svg",
+          "sha256": "4343C9E65B865BCC1CF4F9C8311D50B641CE9C8C7145D33AF1781477ADC16318"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeOverkill.svg",
+          "sha256": "C1CC9ECBA8E9D66504AA0B1837B6EE90494FDE9764DD36AFD74E1B745108D6B9"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgePathway.svg",
+          "sha256": "1D002CE62FDB7F896262700F05758B1399E18A02D703683051B4DC9947789536"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgePlot.svg",
+          "sha256": "AC1A988AA4C9E5CD3FF941DE565520C515968E8E45C29ED1B355964A0B9F9D20"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgePolyEdit.svg",
+          "sha256": "E5C0B13C021D0BD3D3D15FD300FB8EABBC09F0C127212E7EF9C11358DFCB7A9C"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeQDim.svg",
+          "sha256": "5EEE2385B6635B605201D8E83FB3FCD3C9E2E1B8C6C0D484C85297454ED02085"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeQSelect.svg",
+          "sha256": "3777691F8BFA655FB10BF4AD91EAE50D84147B4BD88DCDF77513023B83FE3F7E"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeRay.svg",
+          "sha256": "9923790628E15D3A127DC7DB4DE323C9EA67186C2DC3E6949F726619CBBDBA96"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeRecover.svg",
+          "sha256": "E2065FC3E8646298B50E5EA89EDDB2B20AB93814768911DAE44CE54DB3A366C5"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeRevCloud.svg",
+          "sha256": "953C4DD5737C3C84BE41971386FF069C7CC2A9868A340D9852BC0EC9D5963495"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeRobotPath.svg",
+          "sha256": "77D957A1F39B8F25BA9064775E391C7F04DE405643E87C999BAABA6419CEAF06"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeScript.svg",
+          "sha256": "CBB14C946993D73640CC33D2ED3FEB63E284AC976AF5D2115DC5DC5BAE31F0E8"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeShell.svg",
+          "sha256": "55041F4D01450AFD6FC29EE6A2A5241437DCB8317F400E69F480B42B71988EDA"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeSlice.svg",
+          "sha256": "318C89412E0063AC983800375F45DF103E16A7A3100050AF4C63EBD7D913720B"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeSolidEdit.svg",
+          "sha256": "1BA28602F6D149B7F2A1356681A82A8AB25EA1F4AC8A808B7CB04A38B05DBC75"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeSplineEdit.svg",
+          "sha256": "75A2872A027048888513FE87E04EEF51560D6D22EC77A893A2B3510E89C38D02"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeTable.svg",
+          "sha256": "A546873A8210A7DE44F49F4E089C62DEAD0F60358FD3D564C8DCBBDBDB80F36D"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeTableEdit.svg",
+          "sha256": "C8FD99CBCE12E82402A2648D74566FC116DFCD86C38D6FDE5A7F26BCFA4CB1B9"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeTool.svg",
+          "sha256": "ED6D73AE69AAE12289A067CED8179F3CED620387EC5E29BCD2745CC810DDF955"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeUngroup.svg",
+          "sha256": "23EFCB9E0281ED5DEE4D7197345CBE370609D051824F08F55330694BEB87A077"
+        },
+        {
+          "destination": "vcRoot/Icons/rckForgeXLine.svg",
+          "sha256": "A8D38FFC839F65C07FF68F350B4F366F49C78FE81C442327B12F08E0C9151406"
         }
       ],
       "versions": [
@@ -3581,7 +3833,7 @@
         }
       ],
       "mainDll": "Plugin.RCK.Forge.dll",
-      "mainDllSha256": "14C172A573A9174364F8F96EF79727FCB80570C6F8B51CFFF79AFFCF794F9EE3"
+      "mainDllSha256": "185CB3960DE7F25E2629E1FA259CD919310D7689A6514BE8618D242E5F6208C8"
     },
     {
       "id": "rck.rckstudio",
@@ -4332,6 +4584,21 @@
         }
       ],
       "versions": [
+        {
+          "version": "2.2.3",
+          "contentFiles": [
+            {
+              "destination": "vcRoot/Plugin.RCK.ShapeCut.dll",
+              "sha256": "43C4EE979A3E3A5F9400D64FF8004F593A354BA363B13948B712E5A4CE1865DF"
+            },
+            {
+              "destination": "vcRoot/Icons/rckShapeCut.svg",
+              "sha256": "FF6ACAB312A1F3EB64D9DC8FEBEBDCE7930185D80E37BA839DE035773BA012A8"
+            }
+          ],
+          "mainDll": "Plugin.RCK.ShapeCut.dll",
+          "mainDllSha256": "43C4EE979A3E3A5F9400D64FF8004F593A354BA363B13948B712E5A4CE1865DF"
+        },
         {
           "version": "2.2.2",
           "contentFiles": [

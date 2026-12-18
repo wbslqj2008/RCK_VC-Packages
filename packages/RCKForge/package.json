@@ -3,7 +3,7 @@
   "id": "rck.rckforge",
   "name": "RCK Forge",
   "type": "addon",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "description": "5.1 마이그레이션",
   "mainDll": "Plugin.RCK.Forge.dll",
   "restartRequired": true,
@@ -13,7 +13,7 @@
     "5.1"
   ],
   "releaseNotes": [
-    "RCK Forge: 단면(SEC) 기능 추가, 형상투영 확장(VC 모델 투영 -> CUT/PP), 직사각형 Ortho 등 수정"
+    "RCK Forge: 로봇 경로, 패스웨이, PDF 플롯, 표/부품표/풍선, 구속, 로프트, 폴리선/스플라인 편집, 치수 도구, 자동저장/복구, 질량특성, 로봇툴, 간섭검사, 쉘, 구멍, 3D패턴/대칭, 슬라이스, 알루미늄 프레임, 피처 재편집 추가, 옵션창 오토캐드처럼 변경, HOME 탭 커서 안보이던 문제 수정"
   ],
   "files": [
     {
