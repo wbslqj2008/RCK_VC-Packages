@@ -1,4 +1,4 @@
-# Desktop form for creating GitHub-ready metadata. No GitHub writes or VC installation.
+﻿# Desktop form for creating GitHub-ready metadata. No GitHub writes or VC installation.
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
@@ -50,7 +50,7 @@ Add-Label '사용 안내 PDF' 435
 $pdfBox = Add-Text 435 390; $pdfBox.ReadOnly = $true
 $pdfButton = Add-Button '선택' 570 435
 $pdfButton.Enabled = $false
-Add-Label 'VC 호환 버전' 480; $versionsBox = Add-Text 480; $versionsBox.Text = '5.0, 5.1'
+Add-Label 'VC 호환 버전' 480; $versionsBox = Add-Text 480; $versionsBox.Text = '5.0, 5.1, 5.2'
 $hint = New-Object Windows.Forms.Label
 $hint.Text = '등록 정보를 입력하면 JSON과 업로드용 파일을 생성합니다. 생성 후 GitHub main에 업로드하세요.'
 $hint.Location = New-Object Drawing.Point(20, 530); $hint.Size = New-Object Drawing.Size(640, 40)
@@ -97,7 +97,7 @@ $createButton.Add_Click({
     try {
         if (-not $fileBox.Text -or [string]::IsNullOrWhiteSpace($nameBox.Text) -or [string]::IsNullOrWhiteSpace($idBox.Text) -or [string]::IsNullOrWhiteSpace($descriptionBox.Text)) { throw '메인 파일, 표시 이름, 패키지 ID, 설명을 입력하십시오.' }
         $versions = @($versionsBox.Text -split ',' | ForEach-Object { $_.Trim() } | Where-Object { $_ })
-        if (-not $versions -or @($versions | Where-Object { $_ -notmatch '^\d+\.\d+$' }).Count) { throw 'VC 호환 버전은 5.0, 5.1처럼 입력하십시오.' }
+        if (-not $versions -or @($versions | Where-Object { $_ -notmatch '^\d+\.\d+$' }).Count) { throw 'VC 호환 버전은 5.0, 5.1, 5.2처럼 입력하십시오.' }
         $createButton.Enabled = $false
         if ($kind.SelectedIndex -eq 0) {
             $result = & (Join-Path $PSScriptRoot 'New-AddonPackage.ps1') -DllPath $fileBox.Text -Name $nameBox.Text -PackageId $idBox.Text -Description $descriptionBox.Text -Developer $developerBox.Text -DependencyFiles $script:extraFiles -VcVersions $versions

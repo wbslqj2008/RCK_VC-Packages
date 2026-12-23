@@ -1,4 +1,4 @@
-param(
+﻿param(
     [Parameter(Mandatory = $true)][string[]]$Files,
     [Parameter(Mandatory = $true)][string]$PackageId,
     [Parameter(Mandatory = $true)][string]$Name,
@@ -7,7 +7,7 @@ param(
     [string]$PdfPath = '',
     [string]$DocumentationUrl = '',
     [string]$RepositoryFolder = '',
-    [string[]]$VcVersions = @('5.0', '5.1'),
+    [string[]]$VcVersions = @('5.0', '5.1', '5.2'),
     [string]$Version = '',
     [string]$OutputFolder = '',
     [string]$Repository = 'wbslqj2008/RCK-VC-Packages',

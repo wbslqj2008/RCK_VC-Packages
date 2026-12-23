@@ -1,4 +1,4 @@
-param(
+﻿param(
     [Parameter(Mandatory = $true)][string]$DllPath,
     [Parameter(Mandatory = $true)][string]$Description,
     [string]$Name = '',
@@ -6,7 +6,7 @@ param(
     [string]$Developer = '',
     [string[]]$DependencyFiles = @(),
     [string]$Version = '1.0.0',
-    [string[]]$VcVersions = @('5.0', '5.1'),
+    [string[]]$VcVersions = @('5.0', '5.1', '5.2'),
     [string]$OutputFolder = ''
 )
 $ErrorActionPreference = 'Stop'
@@ -26,7 +26,7 @@ if (-not $PackageId) {
 }
 if ($PackageId -notmatch '^rck\.[a-z0-9][a-z0-9._-]*$' -or $PackageId.StartsWith('rck.ecatalog.') -or $PackageId -eq 'rck.addon-manager') { throw '일반 애드온 ID는 rck.myaddon처럼 입력하십시오. eCatalog 및 매니저 ID는 사용할 수 없습니다.' }
 if ($Version -notmatch '^\d+\.\d+\.\d+$') { throw '최초 버전은 1.0.0처럼 입력하십시오.' }
-if (-not $VcVersions -or @($VcVersions | Where-Object { $_ -notmatch '^\d+\.\d+$' }).Count) { throw 'VC 호환 버전은 5.0, 5.1처럼 입력하십시오.' }
+if (-not $VcVersions -or @($VcVersions | Where-Object { $_ -notmatch '^\d+\.\d+$' }).Count) { throw 'VC 호환 버전은 5.0, 5.1, 5.2처럼 입력하십시오.' }
 $sourceFiles = @($sourceDll)
 $seen = @{ $dllName = $true }
 foreach ($dependency in $DependencyFiles) {
