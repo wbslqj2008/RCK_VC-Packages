@@ -3,7 +3,7 @@
   "id": "rck.rckstudio",
   "name": "RCKStudio",
   "type": "addon",
-  "version": "4.1.4",
+  "version": "4.1.5",
   "description": "VC 최적화 Python IDE",
   "restartRequired": true,
   "systemPackage": false,
@@ -13,7 +13,7 @@
     "5.2"
   ],
   "releaseNotes": [
-    "VC에 원래 들어 있는 log4net.dll을 패키지에서 제외"
+    "VC 5.2 지원 추가"
   ],
   "files": [
     {

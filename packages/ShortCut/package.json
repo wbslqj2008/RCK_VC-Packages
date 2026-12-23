@@ -3,7 +3,7 @@
   "id": "rck.shortcut",
   "name": "ShortCut",
   "type": "addon",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "VC 기능 단축키 모음",
   "restartRequired": true,
   "systemPackage": false,
@@ -13,7 +13,7 @@
     "5.2"
   ],
   "releaseNotes": [
-    "CycleTime·ShortCut: 홈 탭 버튼을 RCK 그룹으로 그룹화 (아이콘 추가)"
+    "VC 5.2 지원 추가"
   ],
   "files": [
     {

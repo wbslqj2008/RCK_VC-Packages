@@ -3,7 +3,7 @@
   "id": "rck.shapecut",
   "name": "Shape Cut",
   "type": "addon",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "description": "3D 화면에서 고른 위치의 단면과 치수 보기",
   "mainDll": "Plugin.RCK.ShapeCut.dll",
   "restartRequired": true,
@@ -13,7 +13,7 @@
     "5.2"
   ],
   "releaseNotes": [
-    "이미지 저장 시 화면 확대에 따라 치수 글자 · 선이 작게 나오던 문제 수정 (늘 같은 비율, 확대했으면 해상도만 높게)"
+    "VC 5.2 지원 추가"
   ],
   "files": [
     {

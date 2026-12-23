@@ -3,7 +3,7 @@
   "id": "rck.cycletime",
   "name": "CycleTime",
   "type": "addon",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "VC Cycle Time 측정 및 관리",
   "restartRequired": true,
   "systemPackage": false,
@@ -13,7 +13,7 @@
     "5.2"
   ],
   "releaseNotes": [
-    "CycleTime·ShortCut: 홈 탭 버튼을 RCK 그룹으로 그룹화 (아이콘 추가)"
+    "VC 5.2 지원 추가"
   ],
   "files": [
     {

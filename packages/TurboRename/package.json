@@ -3,7 +3,7 @@
   "id": "rck.turborename",
   "name": "TurboRename",
   "type": "addon",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Component 이름 일괄 변경",
   "restartRequired": true,
   "systemPackage": false,
@@ -13,7 +13,7 @@
     "5.2"
   ],
   "releaseNotes": [
-    "SortMate 병합 및 도킹 방식 수정"
+    "VC 5.2 지원 추가"
   ],
   "files": [
     {

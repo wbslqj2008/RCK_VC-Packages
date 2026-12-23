@@ -3,7 +3,7 @@
   "id": "rck.codelens",
   "name": "CodeLens",
   "type": "addon",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "우클릭으로 Python 스크립트 열기",
   "restartRequired": true,
   "systemPackage": false,
@@ -13,7 +13,7 @@
     "5.2"
   ],
   "releaseNotes": [
-    "Local Studio와 충돌하는 문제 수정"
+    "VC 5.2 지원 추가"
   ],
   "files": [
     {

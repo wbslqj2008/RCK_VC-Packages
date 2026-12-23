@@ -3,7 +3,7 @@
   "id": "rck.ecatalog.rendering-optimization",
   "name": "Rendering Optimization",
   "type": "ecatalog",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "files": [
     {
       "source": "Rendering Optimization.vcmx",
@@ -20,6 +20,6 @@
     "5.2"
   ],
   "releaseNotes": [
-    "fix: add Rendering Optimization catalog name and author metadata"
+    "VC 5.2 지원 추가"
   ]
 }

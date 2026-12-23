@@ -3,7 +3,7 @@
   "id": "rck.productify",
   "name": "Productify",
   "type": "addon",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Product URI 업데이트",
   "restartRequired": true,
   "systemPackage": false,
@@ -13,7 +13,7 @@
     "5.2"
   ],
   "releaseNotes": [
-    "5.0에서 5.1로 마이그레이션"
+    "VC 5.2 지원 추가"
   ],
   "files": [
     {
