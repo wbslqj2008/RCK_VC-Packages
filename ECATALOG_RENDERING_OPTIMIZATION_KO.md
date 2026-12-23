@@ -1,7 +1,7 @@
 Rendering Optimization eCatalog 배포
 
 - 개발: 이준용 연구원
-- VC 호환: 5.1
+- VC 호환: 5.1, 5.2
 - 패키지 ID: rck.ecatalog.rendering-optimization
 - 현재 버전: 1.0.1
 - 설치 파일: Rendering Optimization.vcmx만 포함. PDF는 GitHub 사용 안내 링크로 제공하며 eCatalog 폴더에 설치하지 않습니다.

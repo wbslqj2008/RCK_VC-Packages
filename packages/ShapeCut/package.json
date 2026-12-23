@@ -9,7 +9,8 @@
   "restartRequired": true,
   "systemPackage": false,
   "vcVersions": [
-    "5.1"
+    "5.1",
+    "5.2"
   ],
   "releaseNotes": [
     "이미지 저장 시 화면 확대에 따라 치수 글자 · 선이 작게 나오던 문제 수정 (늘 같은 비율, 확대했으면 해상도만 높게)"

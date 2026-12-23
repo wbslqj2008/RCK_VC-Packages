@@ -10,7 +10,8 @@
   "systemPackage": false,
   "vcVersions": [
     "5.0",
-    "5.1"
+    "5.1",
+    "5.2"
   ],
   "releaseNotes": [
     "RCK Forge: 패스웨이 곡선(호, 원 -> VC Pathway Curve) 지원 추가, 코드 정리"

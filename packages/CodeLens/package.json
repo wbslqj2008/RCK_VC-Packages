@@ -9,7 +9,8 @@
   "systemPackage": false,
   "vcVersions": [
     "5.0",
-    "5.1"
+    "5.1",
+    "5.2"
   ],
   "releaseNotes": [
     "Local Studio와 충돌하는 문제 수정"

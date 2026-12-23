@@ -9,7 +9,8 @@
   "systemPackage": false,
   "vcVersions": [
     "5.0",
-    "5.1"
+    "5.1",
+    "5.2"
   ],
   "releaseNotes": [
     "VC에 원래 들어 있는 log4net.dll을 패키지에서 제외"

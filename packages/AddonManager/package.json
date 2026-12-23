@@ -9,7 +9,8 @@
   "systemPackage": true,
   "vcVersions": [
     "5.0",
-    "5.1"
+    "5.1",
+    "5.2"
   ],
   "releaseNotes": [
     "저장소 이름 변경 뒤 GitHub 로그인이 계속 풀리던 문제 수정, 패키지 제거가 VC 자체 파일(log4net.dll 등)을 지우지 않도록 보호"

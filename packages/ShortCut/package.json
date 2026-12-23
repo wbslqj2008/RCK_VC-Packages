@@ -9,7 +9,8 @@
   "systemPackage": false,
   "vcVersions": [
     "5.0",
-    "5.1"
+    "5.1",
+    "5.2"
   ],
   "releaseNotes": [
     "CycleTime·ShortCut: 홈 탭 버튼을 RCK 그룹으로 그룹화 (아이콘 추가)"

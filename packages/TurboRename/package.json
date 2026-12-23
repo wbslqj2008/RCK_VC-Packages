@@ -9,7 +9,8 @@
   "systemPackage": false,
   "vcVersions": [
     "5.0",
-    "5.1"
+    "5.1",
+    "5.2"
   ],
   "releaseNotes": [
     "SortMate 병합 및 도킹 방식 수정"
