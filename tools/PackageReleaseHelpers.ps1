@@ -1,4 +1,4 @@
-# Dot-sourced by the release builders. This file never performs GitHub writes.
+﻿# Dot-sourced by the release builders. This file never performs GitHub writes.
 function Write-PackageJson([string]$Path, $Value) {
     $json = $Value | ConvertTo-Json -Depth 20
     [IO.File]::WriteAllText($Path, $json, (New-Object Text.UTF8Encoding($false)))
